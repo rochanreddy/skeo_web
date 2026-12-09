@@ -21,6 +21,9 @@ const columns = [
       { label: 'Job Board', href: '/#jobs' },
       { label: 'Reviews', href: '/#reviews' },
       { label: 'Pricing', href: '/#pricing' },
+      /* The only link into /guides from the site itself; without it the guides
+         are reachable only through the sitemap. */
+      { label: 'AI Guides', href: '/guides' },
     ],
   },
   {
